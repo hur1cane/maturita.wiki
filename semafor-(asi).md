@@ -1,0 +1,8 @@
+![IMG_20230207_131149](https://github.com/hur1cane/maturita/assets/133595645/2ce67aee-b04b-44cd-b1ac-dfa1bb416c63)
+![IMG_20230207_131153](https://github.com/hur1cane/maturita/assets/133595645/a0aaa5e2-3dfa-452d-be7e-1b2ea67843a8)
+![IMG_20230207_131154_1](https://github.com/hur1cane/maturita/assets/133595645/e6f2f45c-c1ce-4465-85f1-61f4bdf775f4)
+![IMG_20230207_131159](https://github.com/hur1cane/maturita/assets/133595645/5841e3c8-0507-4e64-b054-345d6d2348c2)
+![IMG_20230207_131203](https://github.com/hur1cane/maturita/assets/133595645/d0a3d266-f495-4a97-a26a-17657d5d3a88)
+![IMG_20230207_131146](https://github.com/hur1cane/maturita/assets/133595645/a586fad0-76ee-4136-85e3-6be9884eb64f)
+![IMG_20230207_131139](https://github.com/hur1cane/maturita/assets/133595645/69172444-cce4-4042-84a8-83ff45b4dc6b)
+![IMG_20230207_131142](https://github.com/hur1cane/maturita/assets/133595645/e03f1b3f-84fc-4c8d-aa52-61ff2d57b3a4)

@@ -1,3 +1,4 @@
 Welcome to the maturita wiki!
-![image](https://github.com/hur1cane/maturita/assets/133595645/82a66c20-6c8d-4f6a-b47f-d63fe1b0e63d)
+![Výstřižek](https://github.com/hur1cane/maturita/assets/133595645/b4f02ff5-3644-4ba9-906f-069e5422d6a6)
+
 
